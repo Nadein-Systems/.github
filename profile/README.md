@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./nadein-mark.svg" width="88" height="88" alt="Nadein Systems" />
+
 # Nadein Systems
 
 **One ecosystem. Built for humans and intelligent agents.**
